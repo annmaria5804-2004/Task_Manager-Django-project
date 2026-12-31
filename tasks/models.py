@@ -41,3 +41,4 @@ class Task(models.Model):
 # # on_delete=models.CASCADE = # If a project is deleted, all tasks belonging to that project will also be deleted automatically.
     def __str__(self): # __str__() tells Django what name to display for an object when you view it as text.
            return  self.title
+       
